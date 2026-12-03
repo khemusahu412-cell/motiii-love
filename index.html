@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For My Motiii ❤️</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="background-glow"></div>
+  <div id="particles"></div>
+
+  <audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <button class="music-btn" id="musicBtn">♫ Play Music</button>
+
+  <main class="book">
+
+    <!-- PAGE 1: OPENING -->
+    <section class="page active" id="page1">
+      <div class="opening-content">
+        <p class="eyebrow">A LITTLE WORLD MADE JUST FOR YOU</p>
+        <div class="opening-heart">♥</div>
+        <h1>MY DEAR <span>MOTIII</span></h1>
+        <p class="subtitle">Some stories are written by destiny...</p>
+        <p class="small-line">And ours is my favourite one. ❤️</p>
+        <button class="main-btn" onclick="goToPage(2)">OPEN MY HEART <span>♡</span></button>
+      </div>
+    </section>
+
+    <!-- PAGE 2: SHAYARI 1 -->
+    <section class="page" id="page2">
+      <div class="content-card poetry-card">
+        <p class="eyebrow">A FEELING FROM MY HEART</p>
+        <div class="small-heart">♥</div>
+        <h2>कुछ एहसास...</h2>
+        <p class="poetry">
+          कुछ मुलाक़ातें बस यूँ ही नहीं होतीं,<br>
+          उनके पीछे कोई खूबसूरत वजह होती है।<br>
+          आपसे मिलना भी कुछ ऐसा ही था,<br>
+          जैसे मेरी अधूरी कहानी को उसकी वजह मिल गई हो। ❤️
+        </p>
+        <div class="tiny-line"></div>
+        <p class="poetry-note">Some feelings are too beautiful for words.</p>
+        <button class="next-btn" onclick="goToPage(3)">OUR STORY →</button>
+      </div>
+    </section>
+
+    <!-- PAGE 3: RAM NAGAR STORY -->
+    <section class="page" id="page3">
+      <div class="content-card story-card">
+        <p class="eyebrow">CHAPTER 01 · THE BEGINNING</p>
+        <h2>Ram Nagar Wali Pehli Mulaqat</h2>
+        <div class="story-heart">♥</div>
+
+        <p class="story-text">
+          Pata hai Motiii, kabhi-kabhi main sochta hoon ki hamari kahani shuru kahan se hui thi, toh mere dimaag mein sabse pehle Ram Nagar wala din aata hai. Jab mere ghar wale didi ke liye rishta dekhne Rahul ke ghar gaye the, tab maine aapko pehli baar dekha tha.
+
+          Us din shayad aapko andaaza bhi nahi hoga ki aapko dekhkar mere dil mein kitni alag si feeling aayi thi. Pata nahi kyun, lekin aapko dekhte hi ek ajeeb si khushi mehsoos hui thi. Aisa laga jaise kuch khaas hua ho. Main us waqt apni feelings ko samajh bhi nahi paa raha tha aur na hi unhe aapke saamne keh pa raha tha.
+
+          Bas aapko dekhta raha aur mann hi mann bahut khush tha. Shayad wahi pehli mulaqat thi jahan se mere dil mein aapke liye ek alag jagah ban gayi. Mujhe tab nahi pata tha ki woh ek chhoti si mulaqat aage chalkar meri zindagi ki itni khoobsurat kahani ban jayegi.
+
+          Aur phir woh din aaya, 05/04/2025, jab hamare rishte ki shuruaat hui. Us din se aaj tak hamare beech kitni saari baatein, kitne saare ehsaas, kitni saari yaadein aur kitne saare moments hain.
+        </p>
+
+        <p class="signature">— Hamesha aapka ❤️</p>
+        <button class="next-btn" onclick="goToPage(4)">A LITTLE SURPRISE →</button>
+      </div>
+    </section>
+
+    <!-- PAGE 4: HEART BREAK AND REJOIN -->
+    <section class="page" id="page4">
+      <div class="heart-scene">
+        <p class="eyebrow">SOME THINGS ARE WORTH MENDING</p>
+        <h2 class="heart-title">Even a broken heart can find its way...</h2>
+
+        <div class="heart-stage" id="heartStage">
+          <div class="heart-piece heart-left">♥</div>
+          <div class="heart-piece heart-right">♥</div>
+          <div class="heart-glow"></div>
+        </div>
+
+        <p class="heart-caption" id="heartCaption">
+          कुछ एहसास टूटकर भी खत्म नहीं होते...
+        </p>
+        <p class="heart-subcaption" id="heartSubcaption">
+          कभी-कभी उन्हें फिर से जोड़ने की ज़रूरत होती है।
+        </p>
+
+        <button class="next-btn" onclick="goToPage(5)">CONTINUE →</button>
+      </div>
+    </section>
+
+    <!-- PAGE 5: SHAYARI 2 -->
+    <section class="page" id="page5">
+      <div class="content-card poetry-card">
+        <p class="eyebrow">JUST ONE PROMISE</p>
+        <div class="small-heart">♥</div>
+        <h2>बस आपका साथ...</h2>
+        <p class="poetry">
+          ना चाँद चाहिए, ना सितारों की फरमाइश है,<br>
+          मेरी हर छोटी खुशी में आपकी ही ख्वाहिश है।<br>
+          ज़िंदगी कितनी भी मुश्किल क्यों न हो,<br>
+          बस हर कहानी में आपका साथ चाहिए। ❤️
+        </p>
+        <div class="tiny-line"></div>
+        <p class="poetry-note">You make ordinary moments feel special.</p>
+        <button class="next-btn" onclick="goToPage(6)">MORE MEMORIES →</button>
+      </div>
+    </section>
+
+    <!-- PAGE 6: SECOND STORY -->
+    <section class="page" id="page6">
+      <div class="content-card story-card">
+        <p class="eyebrow">CHAPTER 02 · OUR MEMORIES</p>
+        <h2>Hamari Khoobsurat Yaadein</h2>
+        <div class="story-heart">♥</div>
+
+        <p class="story-text">
+          Hamari masti, hamari baatein, ek doosre ko pareshan karna, chhoti-chhoti baaton par hasna aur kabhi-kabhi bina kisi wajah ke ek doosre se baat karte rehna — ye sab mere liye bahut special hai.
+
+          Aapka 2025 mein mera birthday special banana, woh din aur usse judi yaadein mere liye hamesha khaas rahengi. Aur 04/05/2025 ko jab main aapse milne aaya tha, woh pal bhi mere liye bahut yaadgaar hai. Aapse milna, aapke saath waqt bitana aur phir un lamhon ko yaad karna, ye sab mere dil ke bahut kareeb hai.
+
+          Dekhte hi dekhte hamare rishte ko 1 saal, 7 mahine aur 28 din ho gaye. Itne waqt mein humne kitni saari yaadein banayi hain. Kabhi hasi, kabhi nok-jhok, kabhi manana aur kabhi ek doosre ko samajhna — har cheez ne hamare rishte ko apna ek alag rang diya hai.
+
+          Main bas yahi chahta hoon ki aage bhi hum aise hi ek doosre ke saath khush rahein. Aur bhi naye moments banayein, naye places dekhein, khoob saari baatein karein aur jab kabhi purani yaadein yaad karein toh chehre par muskurahat aa jaaye.
+
+          Aap mere liye bahut special hain, Motiii. Shayad main har baar apni feelings sahi se express nahi kar pata, lekin aapki jagah mere dil mein hamesha khaas rahegi.
+        </p>
+
+        <p class="signature">Aap meri favourite feeling hain. ❤️</p>
+        <button class="next-btn" onclick="goToPage(7)">ONE LAST THING →</button>
+      </div>
+    </section>
+
+    <!-- PAGE 7: ENDING -->
+    <section class="page" id="page7">
+      <div class="ending-content">
+        <p class="eyebrow">AND THIS IS NOT THE END</p>
+        <div class="ending-heart">♥</div>
+        <h1>YOU ARE MY<br><span>FAVOURITE STORY</span></h1>
+
+        <p class="ending-message">
+          अगर कभी मेरी कहानी लिखी जाए,<br>
+          तो उसका सबसे खूबसूरत हिस्सा आप होंगी।<br>
+          और आखिरी पन्ने पर बस इतना लिखूँगा,<br>
+          मेरी हर दुआ में आप होंगी। ❤️
+        </p>
+
+        <p class="forever">With lots of love, always. ❤️</p>
+        <p class="final-name">FOR MY MOTIII</p>
+        <button class="main-btn" onclick="goToPage(1)">READ AGAIN ↺</button>
+      </div>
+    </section>
+
+    <!-- PAGE NAVIGATION -->
+    <div class="page-controls">
+      <button id="prevBtn" onclick="changePage(-1)">← PREVIOUS</button>
+      <span id="pageNumber">01 / 07</span>
+      <button id="nextBtn" onclick="changePage(1)">NEXT →</button>
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
